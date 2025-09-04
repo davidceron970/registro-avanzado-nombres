@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Registro Avanzado de Nombres</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; }
+        h1 { text-align: center; }
+        form { display: flex; gap: 10px; margin-bottom: 20px; }
+        input[type="text"] { flex: 1; padding: 8px; font-size: 1rem; }
+        button { padding: 8px 16px; font-size: 1rem; }
+        ul { list-style: none; padding: 0; }
+        li { background: #f0f0f0; margin-bottom: 8px; padding: 8px; display: flex; justify-content: space-between; align-items: center; }
+        .btn-eliminar { background: #e74c3c; border: none; color: white; padding: 4px 8px; cursor: pointer; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <h1>Registro Avanzado de Nombres</h1>
+    <form id="formulario">
+        <input type="text" id="nombre" placeholder="Escribe tu nombre" required />
+        <button type="submit">Registrar</button>
+    </form>
+    <ul id="lista"></ul>
+
+    <script src="app.js"></script>
+</body>
+</html>
